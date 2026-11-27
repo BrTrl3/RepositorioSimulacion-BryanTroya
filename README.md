@@ -8,14 +8,14 @@
 
 Este repositorio reúne el desarrollo de las **prácticas de la asignatura de Simulación**, implementadas principalmente en **Python** (y en **Java** cuando la guía lo pide) con un enfoque modular, ordenado y documentado, siguiendo la arquitectura **MVC** cuando corresponde.
 
-El objetivo es aplicar los fundamentos teóricos del curso mediante la implementación de modelos matemáticos, simulaciones y análisis de resultados, obteniendo soluciones funcionales, comprensibles y verificables. Las prácticas abarcan modelos probabilísticos, crecimiento poblacional, teoría de colas, simulación basada en agentes, generación de números pseudoaleatorios, su validación estadística, el método Monte Carlo y la generación de variables aleatorias.
+El objetivo es aplicar los fundamentos teóricos del curso mediante la implementación de modelos matemáticos, simulaciones y análisis de resultados, obteniendo soluciones funcionales, comprensibles y verificables. Las prácticas abarcan modelos probabilísticos, crecimiento poblacional, teoría de colas, simulación basada en agentes, generación de números pseudoaleatorios, su validación estadística, el método Monte Carlo y la generación de variables aleatorias (transformada inversa y aceptación-rechazo).
 
 ## 🛠️ Tecnologías utilizadas
 
 | Tecnología | Uso |
 | :--- | :--- |
 | **Python** | Lenguaje principal de todas las prácticas |
-| **Java** | Implementación alternativa y comparación de resultados (prácticas 1, 5, 6, 7 y 8) |
+| **Java** | Implementación alternativa y comparación de resultados (prácticas 1, 5, 6, 7, 8 y 9) |
 | **NumPy** | Cálculos numéricos y generación de variables aleatorias |
 | **Pandas** | Manejo de tablas y exportación de resultados |
 | **Matplotlib** | Visualización de resultados mediante gráficas |
@@ -39,7 +39,7 @@ cd RepositorioSimulacion-BryanTroya
 
 ### ☕ Requisito de Java (JDK)
 
-Las prácticas 1, 5, 6, 7 y 8 tienen versión en Java, por lo que necesitan un **JDK 11 o superior** (por ejemplo [Eclipse Temurin](https://adoptium.net/) u [Oracle JDK](https://www.oracle.com/java/technologies/downloads/)) con `java` y `javac` disponibles en el `PATH`. Para comprobarlo:
+Las prácticas 1, 5, 6, 7, 8 y 9 tienen versión en Java, por lo que necesitan un **JDK 11 o superior** (por ejemplo [Eclipse Temurin](https://adoptium.net/) u [Oracle JDK](https://www.oracle.com/java/technologies/downloads/)) con `java` y `javac` disponibles en el `PATH`. Para comprobarlo:
 
 ```bash
 java -version
@@ -62,7 +62,8 @@ RepositorioSimulacion-BryanTroya/
 ├── practica5/           # Práctica 5: LCG en Python y Java (con su propio README)
 ├── practica6/           # Práctica 6: validación estadística del LCG (con su propio README)
 ├── practica7/           # Práctica 7: estimación de π con Monte Carlo (con su propio README)
-└── practica8/           # Práctica 8: Transformada Inversa (con su propio README)
+├── practica8/           # Práctica 8: Transformada Inversa (con su propio README)
+└── practica9/           # Práctica 9: aceptación-rechazo de Von Neumann (con su propio README)
 ```
 
 Cada práctica contiene su **código fuente**, sus **dependencias** y su **propia documentación detallada**.
@@ -79,6 +80,7 @@ Cada práctica contiene su **código fuente**, sus **dependencias** y su **propi
 | **Práctica 6** | Validación estadística de números pseudoaleatorios con Chi-cuadrado y Kolmogorov-Smirnov (Python + Java) | [`practica6/README.md`](practica6/README.md) |
 | **Práctica 7** | Estimación de π con el método Monte Carlo usando el LCG: comparación con NumPy, Python vs Java y réplicas con distintas semillas | [`practica7/README.md`](practica7/README.md) |
 | **Práctica 8** | Generación de variables exponenciales con el método de la Transformada Inversa (Python + Java) | [`practica8/README.md`](practica8/README.md) |
+| **Práctica 9** | Generación de variables aleatorias con el método de aceptación-rechazo de Von Neumann (Python + Java) | [`practica9/README.md`](practica9/README.md) |
 
 > 💡 Para conocer los objetivos, la implementación, la ejecución y los resultados de cada práctica, consulta el `README.md` correspondiente.
 
