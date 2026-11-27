@@ -37,6 +37,17 @@ cd RepositorioSimulacion-BryanTroya
 
 > **Nota:** Cada práctica es independiente y puede tener sus propias dependencias. Se recomienda revisar el `README.md` de cada práctica para ver sus instrucciones específicas de instalación y ejecución.
 
+### ☕ Requisito de Java (JDK)
+
+Las prácticas 1, 5, 6, 7 y 8 tienen versión en Java, por lo que necesitan un **JDK 11 o superior** (por ejemplo [Eclipse Temurin](https://adoptium.net/) u [Oracle JDK](https://www.oracle.com/java/technologies/downloads/)) con `java` y `javac` disponibles en el `PATH`. Para comprobarlo:
+
+```bash
+java -version
+javac -version
+```
+
+> **Nota:** El JDK **no se incluye en el repositorio**. La carpeta `oracleJdk-27/` es una instalación local del autor y está en el `.gitignore`; quien descargue el proyecto debe instalar su propio JDK.
+
 ## 📁 Estructura del proyecto
 
 ```
