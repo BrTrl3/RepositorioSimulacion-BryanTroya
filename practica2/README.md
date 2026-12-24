@@ -1,9 +1,9 @@
-# 📈 Práctica 2 - Modelos de Crecimiento Poblacional
+# Práctica 2 - Modelos de Crecimiento Poblacional
 
 **Materia:** Simulación
 **Autor:** Bryan Troya
 
-## 📖 1. Descripción del proyecto
+## 1. Descripción del proyecto
 
 Este proyecto implementa y **compara cuatro modelos de crecimiento poblacional**: determinístico, discreto, estocástico y continuo (resuelto numéricamente con el método de Euler).
 
@@ -15,7 +15,7 @@ DATOS = [1000, 1100, 1250, 1400, 1600, 1850, 2100]
 
 El primer valor se usa como población inicial (`P0 = 1000`) y la serie completa se superpone en la gráfica como referencia de los datos observados. Además, se generan escenarios de **crecimiento y decrecimiento**, un análisis de la **influencia de `r`** y una comparación de **30 réplicas del modelo estocástico** para analizar el efecto de la aleatoriedad.
 
-## 🛠️ 2. Tecnologías utilizadas
+## 2. Tecnologías utilizadas
 
 | Tecnología | Uso |
 | :--- | :--- |
@@ -23,7 +23,7 @@ El primer valor se usa como población inicial (`P0 = 1000`) y la serie completa
 | ![NumPy](https://img.shields.io/badge/NumPy-2.x-green) | Cálculo exponencial, ruido aleatorio y promedio de réplicas |
 | ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.x-orange) | Gráficas comparativas de los modelos |
 
-## ⚙️ 3. Instalación
+## 3. Instalación
 
 1. Clonar el repositorio:
 
@@ -52,7 +52,7 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## 🚀 4. Configuración y Uso
+## 4. Configuración y Uso
 
 Ejecutar la simulación desde la carpeta `practica2`:
 
@@ -103,30 +103,31 @@ Al ejecutar se muestran cuatro figuras:
 | **Estocástico** | Incremento con ruido aleatorio normal de media 0 y desviación `sigma` |
 | **Continuo (Euler)** | Aproximación numérica de `dP/dt = r·P` con paso `dt` |
 
-> 🎲 El modelo estocástico usa ruido aleatorio, por lo que cada ejecución produce una curva distinta.
+> El modelo estocástico usa ruido aleatorio, por lo que cada ejecución produce una curva distinta.
 
-## 📁 5. Estructura del proyecto
+## 5. Estructura del proyecto
 
 ```
 practica2/
 ├── main.py                      # Lanzador opcional desde la raíz
 ├── python/                      # Código fuente
 │   ├── main.py                  # Punto de entrada y parámetros
-│   ├── modelos/                 # 🧠 Modelos de crecimiento
+│   ├── modelos/                 # Modelos de crecimiento
 │   │   ├── deterministico.py    #   Solución analítica exponencial
 │   │   ├── discreto.py          #   Modelo discreto paso a paso
 │   │   ├── estocastico.py       #   Modelo con ruido aleatorio
 │   │   └── continuo.py          #   Modelo continuo por método de Euler
 │   └── graficas/
 │       └── graficas.py          #   Gráficas comparativas con Matplotlib
+├── APE 2-Bryan-Troya.pdf        # Informe de la práctica
 ├── requirements.txt             # Dependencias del proyecto
 ├── .gitignore                   # Archivos ignorados por Git
 └── README.md                    # Este archivo
 ```
 
-## ℹ️ 6. Información adicional
+## 6. Información adicional
 
-### ✨ Características clave
+### Características clave
 
 - **Cuatro enfoques de simulación** con la misma configuración inicial para compararlos directamente.
 - **Uso del arreglo `DATOS` de la guía** como entrada y referencia de la comparación.
@@ -136,16 +137,6 @@ practica2/
 - **Ruido gaussiano** (`numpy.random.normal`) en el modelo estocástico, con la población restringida a valores no negativos.
 - **30 réplicas estocásticas** para visualizar la dispersión producida por la aleatoriedad.
 
-### 🔍 Interpretación de resultados
-
-- El modelo **determinístico** (exponencial analítica) sirve como referencia exacta.
-- El modelo **discreto** se aproxima al determinístico cuando el paso es pequeño.
-- El modelo **continuo con Euler** converge a la solución analítica al reducir `dt`.
-- El modelo **estocástico** fluctúa alrededor de la tendencia determinística; al aumentar `sigma`, las réplicas se separan más entre sí.
-- Con `r > 0` la población crece; con `r < 0` decrece; con `r = 0` permanece constante.
-- Al comparar con `DATOS`, se observa que la serie real crece más rápido que el modelo con `r = 0.10`, lo que sugiere una tasa efectiva cercana a `0.12`.
-
-
-## 📄 7. Licencia
+### Licencia
 
 Proyecto académico para la materia de **Simulación**. Uso educativo.

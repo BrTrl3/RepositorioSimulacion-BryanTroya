@@ -1,9 +1,9 @@
-# 🎯 Práctica 9 - Generación de Variables Aleatorias con Aceptación-Rechazo de Von Neumann
+# Práctica 9 - Generación de Variables Aleatorias con Aceptación-Rechazo de Von Neumann
 
 **Materia:** Simulación
 **Autor:** Bryan Troya
 
-## 📖 1. Descripción del proyecto
+## 1. Descripción del proyecto
 
 Este proyecto implementa el **método de aceptación-rechazo de Von Neumann** para generar variables aleatorias que siguen una distribución objetivo `f(x)` a partir de una distribución propuesta `g(x)` fácil de muestrear:
 
@@ -24,7 +24,7 @@ Los números uniformes se obtienen con el generador congruencial lineal de las p
 
 La práctica se implementa en **Python** y en **Java**.
 
-## 🛠️ 2. Tecnologías utilizadas
+## 2. Tecnologías utilizadas
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ La práctica se implementa en **Python** y en **Java**.
 
 > El proyecto sigue el patrón de arquitectura **MVC** (Modelo - Vista - Controlador) tanto en Python como en Java.
 
-## ⚙️ 3. Instalación
+## 3. Instalación
 
 1. Clonar el repositorio:
 
@@ -73,7 +73,7 @@ java -version
 javac -version
 ```
 
-## 🚀 4. Configuración y Uso
+## 4. Configuración y Uso
 
 ### Python
 
@@ -112,19 +112,19 @@ Opciones disponibles: `--sizes 1000,5000,10000`, `--seed`, `--output-dir` y `--h
 python -m unittest discover -s python/tests -t python -v
 ```
 
-## 📁 5. Estructura del proyecto
+## 5. Estructura del proyecto
 
 ```
 practica9/
 ├── python/                       # Implementación en Python (MVC)
 │   ├── main.py                   #   Punto de entrada
-│   ├── model/                    #   🧠 Modelo
+│   ├── model/                    #   Modelo
 │   │   ├── lcg.py                #     Generador de uniformes U(0,1)
 │   │   ├── aceptacion_rechazo.py #     Distribuciones objetivo y algoritmo de Von Neumann
 │   │   └── comparacion.py        #     Comparación Python vs Java
-│   ├── controller/               #   🎮 Controlador
+│   ├── controller/               #   Controlador
 │   │   └── practica_controller.py #    Orquesta las simulaciones y la versión Java
-│   ├── view/                     #   🖥️ Vista
+│   ├── view/                     #   Vista
 │   │   ├── consola.py            #     Salida por consola
 │   │   ├── graficas.py           #     Dispersión, histogramas y eficiencia
 │   │   └── reportes.py           #     Exportación a CSV con Pandas
@@ -140,9 +140,9 @@ practica9/
 └── README.md                     # Este archivo
 ```
 
-## ℹ️ 6. Información adicional
+## 6. Información adicional
 
-### ✨ Características clave
+### Características clave
 
 - Patrón **MVC** separado en Python y en Java.
 - Algoritmo general `U ≤ f(X) / (M·g(X))`, aplicado a `f(x) = 2x` y a `f(x) = 3x²`.
@@ -150,6 +150,6 @@ practica9/
 - Comparación automática Python vs Java candidato a candidato.
 - Gráficas de candidatos aceptados/rechazados, histograma con la curva teórica y eficiencia por N.
 
-### 📄 Licencia
+### Licencia
 
 Proyecto académico para la materia de **Simulación**. Uso educativo.

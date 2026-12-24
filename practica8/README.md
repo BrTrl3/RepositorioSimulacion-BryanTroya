@@ -1,9 +1,9 @@
-# 🎲 Práctica 8 - Generación de Variables Aleatorias con la Transformada Inversa
+# Práctica 8 - Generación de Variables Aleatorias con la Transformada Inversa
 
 **Materia:** Simulación
 **Autor:** Bryan Troya
 
-## 📖 1. Descripción del proyecto
+## 1. Descripción del proyecto
 
 Este proyecto implementa el **método de la Transformada Inversa** para generar variables aleatorias con **distribución exponencial** a partir de números uniformes U(0,1):
 
@@ -15,7 +15,7 @@ Los números uniformes se obtienen con un generador congruencial lineal (a = 166
 
 La práctica se implementa en **Python** y en **Java**.
 
-## 🛠️ 2. Tecnologías utilizadas
+## 2. Tecnologías utilizadas
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
@@ -28,7 +28,7 @@ La práctica se implementa en **Python** y en **Java**.
 
 > El proyecto sigue el patrón de arquitectura **MVC** (Modelo - Vista - Controlador) tanto en Python como en Java.
 
-## ⚙️ 3. Instalación
+## 3. Instalación
 
 1. Clonar el repositorio:
 
@@ -64,7 +64,7 @@ java -version
 javac -version
 ```
 
-## 🚀 4. Configuración y Uso
+## 4. Configuración y Uso
 
 ### Python
 
@@ -103,19 +103,19 @@ Opciones disponibles: `--count`, `--lambda`, `--output-dir` y `--help`.
 python -m unittest discover -s python/tests -t python -v
 ```
 
-## 📁 5. Estructura del proyecto
+## 5. Estructura del proyecto
 
 ```
 practica8/
 ├── python/                       # Implementación en Python (MVC)
 │   ├── main.py                   #   Punto de entrada
-│   ├── model/                    #   🧠 Modelo
+│   ├── model/                    #   Modelo
 │   │   ├── lcg.py                #     Generador de uniformes U(0,1)
 │   │   ├── transformada.py       #     Transformada Inversa, densidad y estadísticas
 │   │   └── comparacion.py        #     Comparación Python vs Java
-│   ├── controller/               #   🎮 Controlador
+│   ├── controller/               #   Controlador
 │   │   └── practica_controller.py #    Orquesta el modelo y la versión Java
-│   ├── view/                     #   🖥️ Vista
+│   ├── view/                     #   Vista
 │   │   ├── consola.py            #     Salida por consola
 │   │   ├── graficas.py           #     Histogramas y curvas con Matplotlib
 │   │   └── reportes.py           #     Exportación a CSV con Pandas
@@ -131,9 +131,9 @@ practica8/
 └── README.md                     # Este archivo
 ```
 
-## ℹ️ 6. Información adicional
+## 6. Información adicional
 
-### ✨ Características clave
+### Características clave
 
 - Patrón **MVC** separado en Python y en Java.
 - Validación de λ > 0 en ambos lenguajes.
@@ -141,6 +141,6 @@ practica8/
 - Comparación automática Python vs Java valor a valor.
 - Gráficas guardadas automáticamente en `resultados/`.
 
-### 📄 Licencia
+### Licencia
 
 Proyecto académico para la materia de **Simulación**. Uso educativo.

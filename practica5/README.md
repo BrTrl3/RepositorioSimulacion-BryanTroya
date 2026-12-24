@@ -1,9 +1,9 @@
-# 🎲 Práctica 5 - Generador Congruencial Lineal (LCG) en Python y Java
+# Práctica 5 - Generador Congruencial Lineal (LCG) en Python y Java
 
 **Materia:** Simulación
 **Autor:** Bryan Troya
 
-## 📖 1. Descripción del proyecto
+## 1. Descripción del proyecto
 
 Este proyecto implementa un **Generador Congruencial Lineal (LCG)**, un método para generar números **pseudoaleatorios**, con la relación:
 
@@ -18,7 +18,7 @@ El propósito es **implementar el mismo algoritmo en Python y en Java y comproba
 
 La práctica se implementa en **Python** y en **Java**.
 
-## 🛠️ 2. Tecnologías utilizadas
+## 2. Tecnologías utilizadas
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ La práctica se implementa en **Python** y en **Java**.
 
 > El proyecto sigue el patrón de arquitectura **MVC** (Modelo - Vista - Controlador) tanto en Python como en Java.
 
-## ⚙️ 3. Instalación
+## 3. Instalación
 
 1. Clonar el repositorio:
 
@@ -65,7 +65,7 @@ java -version
 javac -version
 ```
 
-## 🚀 4. Configuración y Uso
+## 4. Configuración y Uso
 
 ### Python
 
@@ -115,17 +115,17 @@ java -cp java Main --seed 12345 --count 10000
 python -m unittest discover -s tests -v
 ```
 
-## 📁 5. Estructura del proyecto
+## 5. Estructura del proyecto
 
 ```
 practica5/
 ├── main.py                  # Punto de entrada (Python)
-├── model/                   # 🧠 Modelo (MVC)
+├── model/                   # Modelo (MVC)
 │   ├── lcg.py               #   Generador congruencial lineal
 │   └── analysis.py          #   Estadísticas, período y comparaciones
-├── controller/              # 🎮 Controlador (MVC)
+├── controller/              # Controlador (MVC)
 │   └── lcg_controller.py    #   Orquesta el modelo, la vista y la versión Java
-├── view/                    # 🖥️ Vista (MVC)
+├── view/                    # Vista (MVC)
 │   ├── consola.py           #   Salida por consola
 │   ├── graficas.py          #   Gráficas con Matplotlib
 │   └── reportes.py          #   Exportación a CSV
@@ -141,9 +141,9 @@ practica5/
 └── README.md                # Este archivo
 ```
 
-## ℹ️ 6. Información adicional
+## 6. Información adicional
 
-### ✨ Características clave
+### Características clave
 
 - Patrón **MVC** separado en Python y en Java.
 - La misma secuencia en ambos lenguajes: en Java se usa `long` con máscara de 32 bits para evitar desbordamientos.
@@ -151,6 +151,6 @@ practica5/
 - Gráficas guardadas automáticamente en `resultados/`.
 - Parámetros configurables por línea de comandos.
 
-### 📄 Licencia
+### Licencia
 
 Proyecto académico para la materia de **Simulación**. Uso educativo.

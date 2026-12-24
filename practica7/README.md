@@ -1,9 +1,9 @@
-# 🎯 Práctica 7 - Estimación de π mediante el método de Monte Carlo
+# Práctica 7 - Estimación de π mediante el método de Monte Carlo
 
 **Materia:** Simulación
 **Autor:** Bryan Troya
 
-## 📖 1. Descripción del proyecto
+## 1. Descripción del proyecto
 
 Este proyecto aplica el **método de Monte Carlo** para aproximar el valor de π. Se generan `N` puntos aleatorios `(x, y)` en el cuadrado `[0,1) × [0,1)` y se cuentan los que caen dentro del cuarto de círculo de radio 1 (`x² + y² ≤ 1`):
 
@@ -15,7 +15,7 @@ donde `Nc` es el número de puntos dentro del círculo y `N` el total de puntos 
 
 El experimento se implementa en **Python y Java** con el **mismo generador congruencial lineal (LCG)** (`a = 1664525`, `c = 1013904223`, `m = 2³²`), de modo que con la misma semilla ambos programas producen exactamente la misma secuencia. Se ejecuta para `N = 1 000, 10 000, 100 000 y 1 000 000` y se comparan la estimación, el error absoluto y el tiempo de ejecución de cada lenguaje mediante cuadros estadísticos y gráficas.
 
-## 🛠️ 2. Tecnologías utilizadas
+## 2. Tecnologías utilizadas
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ El experimento se implementa en **Python y Java** con el **mismo generador congr
 
 > Ambas implementaciones siguen el patrón **MVC** (Modelo - Vista - Controlador).
 
-## ⚙️ 3. Instalación
+## 3. Instalación
 
 1. Clonar el repositorio:
 
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 
 4. Verificar que el JDK esté instalado (`javac -version`).
 
-## 🚀 4. Configuración y Uso
+## 4. Configuración y Uso
 
 Desde la carpeta `practica7`, ejecutar ambas versiones y generar la comparación:
 
@@ -83,7 +83,7 @@ El programa muestra los cuadros en consola y guarda en `resultados/`:
 - Cuadros en CSV y todos juntos en `cuadros_estadisticos.md`.
 - Gráficas en `resultados/graficas/`: dispersión de puntos, convergencia, error vs. N, tiempos y variabilidad con 30 semillas.
 
-## 📁 5. Estructura del proyecto
+## 5. Estructura del proyecto
 
 ```
 practica7/
@@ -104,19 +104,20 @@ practica7/
 │   ├── controlador/             # MonteCarloController.java
 │   └── vista/                   # Consola.java, ReporteCsv.java
 ├── resultados/                  # Salidas generadas (CSV, Markdown, PNG)
+├── APE7_BryanTroya.docx.pdf     # Informe de la práctica
 ├── requirements.txt
 └── README.md
 ```
 
-## ℹ️ 6. Información adicional
+## 6. Información adicional
 
-### ✨ Características clave
+### Características clave
 
 - **Mismo LCG en ambos lenguajes**: la secuencia y el número de puntos dentro del círculo coinciden exactamente; el programa lo verifica en un cuadro.
 - **Tiempos promediados** en varias repeticiones; en Java se hace una corrida de calentamiento para el compilador JIT.
 - **Versión NumPy** vectorizada como referencia adicional de rendimiento.
 - **Análisis con 30 semillas** para estudiar la variabilidad del estimador frente al error estándar teórico.
 
-### 📄 Licencia
+### Licencia
 
 Proyecto académico para la materia de **Simulación**. Uso educativo.
