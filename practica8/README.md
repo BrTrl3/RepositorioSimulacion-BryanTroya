@@ -50,6 +50,8 @@ python -m venv .venv
 source .venv/bin/activate
 ```
 
+> Si PowerShell bloquea la activación, ejecute antes `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`; solo afecta a esa ventana. En Linux/Mac, cree el entorno con `python3` en lugar de `python`.
+
 3. Instalar dependencias:
 
 ```bash

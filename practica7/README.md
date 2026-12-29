@@ -19,10 +19,10 @@ El experimento se implementa en **Python y Java** con el **mismo generador congr
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
-| ![Python](https://img.shields.io/badge/Python-3.13-blue) | 3.13+ | Implementación principal y análisis |
-| ![NumPy](https://img.shields.io/badge/NumPy-2.5.4-green) | 2.5.4 | Versión vectorizada y estadísticas |
-| ![Pandas](https://img.shields.io/badge/Pandas-3.1.1-purple) | 3.1.1 | Cuadros estadísticos comparativos |
-| ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.11.2-orange) | 3.11.2 | Gráficas |
+| ![Python](https://img.shields.io/badge/Python-3.10+-blue) | 3.10+ | Implementación principal y análisis |
+| ![NumPy](https://img.shields.io/badge/NumPy-1.24+-green) | 1.24+ | Versión vectorizada y estadísticas |
+| ![Pandas](https://img.shields.io/badge/Pandas-2.0+-purple) | 2.0+ | Cuadros estadísticos comparativos |
+| ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7+-orange) | 3.7+ | Gráficas |
 | ![Java](https://img.shields.io/badge/Java-11+-red) | JDK 11+ | Implementación cruzada |
 
 > Ambas implementaciones siguen el patrón **MVC** (Modelo - Vista - Controlador).
@@ -48,6 +48,8 @@ python -m venv .venv
 # Activar entorno (Linux/Mac)
 source .venv/bin/activate
 ```
+
+> Si PowerShell bloquea la activación, ejecute antes `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`; solo afecta a esa ventana. En Linux/Mac, cree el entorno con `python3` en lugar de `python`.
 
 3. Instalar dependencias:
 

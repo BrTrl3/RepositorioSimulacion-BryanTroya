@@ -1,6 +1,4 @@
-# Dependencias directas del proyecto.
-# Versiones verificadas con Python 3.14 en un entorno virtual limpio.
-simpy==4.1.2
-numpy==2.5.4
-matplotlib==3.11.2
-streamlit==1.66.0
+simpy>=4.1,<5
+numpy>=1.24,<3
+matplotlib>=3.7,<4
+streamlit>=1.65,<2

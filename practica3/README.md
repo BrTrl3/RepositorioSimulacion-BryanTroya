@@ -21,11 +21,11 @@ Se trabajan los tres escenarios de la guía:
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
-| Python | 3.12+ | Lenguaje principal |
-| SimPy | 4.1.2 | Simulación de eventos discretos |
-| NumPy | 2.5.4 | Variables aleatorias exponenciales y cálculos |
-| Matplotlib | 3.11.2 | Gráficas |
-| Streamlit | 1.66.0 | Interfaz web local |
+| Python | 3.10+ | Lenguaje principal |
+| SimPy | 4.1+ | Simulación de eventos discretos |
+| NumPy | 1.24+ | Variables aleatorias exponenciales y cálculos |
+| Matplotlib | 3.7+ | Gráficas |
+| Streamlit | 1.65+ | Interfaz web local |
 | unittest | estándar | Pruebas automatizadas |
 
 > El proyecto sigue el patrón de arquitectura **MVC** (Modelo - Vista - Controlador).
@@ -51,6 +51,8 @@ python -m venv .venv
 # Activar entorno (Linux/Mac)
 source .venv/bin/activate
 ```
+
+> Si PowerShell bloquea la activación, ejecute antes `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`; solo afecta a esa ventana. En Linux/Mac, cree el entorno con `python3` en lugar de `python`.
 
 3. Instalar dependencias:
 

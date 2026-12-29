@@ -19,7 +19,7 @@ El primer valor se usa como población inicial (`P0 = 1000`) y la serie completa
 
 | Tecnología | Uso |
 | :--- | :--- |
-| ![Python](https://img.shields.io/badge/Python-3.12%2B-blue) | Lenguaje principal |
+| ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) | Lenguaje principal |
 | ![NumPy](https://img.shields.io/badge/NumPy-2.x-green) | Cálculo exponencial, ruido aleatorio y promedio de réplicas |
 | ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.x-orange) | Gráficas comparativas de los modelos |
 
@@ -45,12 +45,16 @@ python -m venv .venv
 source .venv/bin/activate
 ```
 
+> Si PowerShell bloquea la activación, ejecute antes `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`; solo afecta a esa ventana. En Linux/Mac, cree el entorno con `python3` en lugar de `python`.
+
 3. Instalar dependencias:
 
 ```bash
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+> En Ubuntu, Matplotlib necesita `python3-tk` para abrir las ventanas: `sudo apt install python3-tk`. Sin ese paquete, las gráficas solo se guardan en `resultados/`.
 
 ## 4. Configuración y Uso
 
@@ -87,7 +91,7 @@ python main.py
 
 ### Gráficas generadas
 
-Al ejecutar se muestran cuatro figuras:
+Al ejecutar se muestran cuatro figuras, una por una (al cerrar una ventana aparece la siguiente), y se guardan en la carpeta `resultados/`:
 
 | Gráfica | Contenido |
 | :--- | :--- |
@@ -119,6 +123,7 @@ practica2/
 │   │   └── continuo.py          #   Modelo continuo por método de Euler
 │   └── graficas/
 │       └── graficas.py          #   Gráficas comparativas con Matplotlib
+├── resultados/                  # Gráficas generadas al ejecutar
 ├── APE 2-Bryan-Troya.pdf        # Informe de la práctica
 ├── requirements.txt             # Dependencias del proyecto
 ├── .gitignore                   # Archivos ignorados por Git

@@ -21,9 +21,9 @@ El problema que resuelve es **comparar el comportamiento del modelo original (pe
 
 | Tecnología | Versión | Uso |
 | :--- | :--- | :--- |
-| ![Python](https://img.shields.io/badge/Python-3.12-blue) | 3.12+ | Lenguaje principal |
-| ![NumPy](https://img.shields.io/badge/NumPy-2.5.3-green) | 2.5.3 | Generación de pesos aleatorios y operaciones numéricas |
-| ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.11.2-orange) | 3.11.2 | Gráficas comparativas y de influencia |
+| ![Python](https://img.shields.io/badge/Python-3.10+-blue) | 3.10+ | Lenguaje principal |
+| ![NumPy](https://img.shields.io/badge/NumPy-1.24+-green) | 1.24+ | Generación de pesos aleatorios y operaciones numéricas |
+| ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7+-orange) | 3.7+ | Gráficas comparativas y de influencia |
 
 > El proyecto sigue el patrón de arquitectura **MVC** (Modelo - Vista - Controlador).
 
@@ -48,6 +48,8 @@ python -m venv .venv
 # Activar entorno (Linux/Mac)
 source .venv/bin/activate
 ```
+
+> Si PowerShell bloquea la activación, ejecute antes `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`; solo afecta a esa ventana. En Linux/Mac, cree el entorno con `python3` en lugar de `python`.
 
 3. Instalar dependencias:
 

@@ -1,4 +1,18 @@
+from pathlib import Path
+
 import matplotlib.pyplot as plt
+
+
+CARPETA_RESULTADOS = Path(__file__).resolve().parents[2] / "resultados"
+
+
+def _guardar_y_mostrar(nombre):
+
+    CARPETA_RESULTADOS.mkdir(parents=True, exist_ok=True)
+    ruta = CARPETA_RESULTADOS / nombre
+    plt.savefig(ruta, dpi=150)
+    print(f"Grafica guardada en: {ruta}")
+    plt.show()
 
 
 def _configurar_ejes(titulo):
@@ -63,7 +77,7 @@ def graficar_modelos(
     )
 
     plt.tight_layout()
-    plt.show()
+    _guardar_y_mostrar("01_comparacion_modelos.png")
 
 
 def graficar_crecimiento_decrecimiento(
@@ -103,7 +117,7 @@ def graficar_crecimiento_decrecimiento(
 
     fig.suptitle("Escenarios de crecimiento y decrecimiento")
     fig.tight_layout()
-    plt.show()
+    _guardar_y_mostrar("02_crecimiento_decrecimiento.png")
 
 
 def graficar_influencia_r(curvas):
@@ -116,7 +130,7 @@ def graficar_influencia_r(curvas):
     _configurar_ejes("Influencia de la tasa de crecimiento r")
 
     plt.tight_layout()
-    plt.show()
+    _guardar_y_mostrar("03_influencia_r.png")
 
 
 def graficar_replicas_estocasticas(
@@ -157,4 +171,4 @@ def graficar_replicas_estocasticas(
     _configurar_ejes("Efecto de la aleatoriedad (30 replicas)")
 
     plt.tight_layout()
-    plt.show()
+    _guardar_y_mostrar("04_replicas_estocasticas.png")
