@@ -138,6 +138,7 @@ practica5/
 │   └── vista/               #   Consola y ReporteCsv
 ├── tests/                   # Pruebas automatizadas
 ├── resultados/              # Gráficas y CSV generados al ejecutar
+├── APE5_BryanTroya.pdf      # Informe de la práctica
 ├── requirements.txt         # Dependencias del proyecto
 ├── .gitignore               # Archivos ignorados por Git
 └── README.md                # Este archivo

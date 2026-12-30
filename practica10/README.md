@@ -100,6 +100,7 @@ python -m pytest -v
 ```
 practica10/
 ├── README.md                            # Este archivo
+├── APE10_BryanTroya.pdf                 # Informe de la práctica
 ├── .gitignore                           # Archivos ignorados por Git
 └── Simulacion_DistribucionesDeProbabilidad/
     ├── main.py                          # Punto de entrada

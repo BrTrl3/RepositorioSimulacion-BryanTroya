@@ -69,7 +69,7 @@ Iniciar la aplicación desde la carpeta `practica3`:
 streamlit run app.py
 ```
 
-Streamlit muestra una dirección local (normalmente `http://localhost:8501`) que se abre en el navegador. Para detener la aplicación se presiona `Ctrl + C` en la terminal.
+Streamlit muestra una dirección local (normalmente `http://localhost:8501`) que se abre en el navegador. La primera vez puede pedir un correo electrónico en la terminal: basta con presionar `Enter` para omitirlo. Para detener la aplicación se presiona `Ctrl + C` en la terminal.
 
 En la barra lateral se configura la simulación:
 

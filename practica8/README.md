@@ -128,6 +128,7 @@ practica8/
 │   ├── controlador/              #   PracticaController
 │   └── vista/                    #   Consola y ReporteCsv
 ├── resultados/                   # Gráficas y CSV generados al ejecutar
+├── APE8_BryanTroya.pdf           # Informe de la práctica
 ├── requirements.txt              # Dependencias del proyecto
 ├── .gitignore                    # Archivos ignorados por Git
 └── README.md                     # Este archivo

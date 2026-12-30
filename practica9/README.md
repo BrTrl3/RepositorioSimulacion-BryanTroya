@@ -137,6 +137,7 @@ practica9/
 │   ├── controlador/              #   PracticaController
 │   └── vista/                    #   Consola y ReporteCsv
 ├── resultados/                   # Gráficas y CSV generados al ejecutar
+├── APE9_BryanTroya.pdf           # Informe de la práctica
 ├── requirements.txt              # Dependencias del proyecto
 ├── .gitignore                    # Archivos ignorados por Git
 └── README.md                     # Este archivo

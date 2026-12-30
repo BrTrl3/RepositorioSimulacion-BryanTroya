@@ -106,9 +106,10 @@ practica7/
 │   ├── controlador/             # MonteCarloController.java
 │   └── vista/                   # Consola.java, ReporteCsv.java
 ├── resultados/                  # Salidas generadas (CSV, Markdown, PNG)
-├── APE7_BryanTroya.docx.pdf     # Informe de la práctica
-├── requirements.txt
-└── README.md
+├── APE7_BryanTroya.pdf          # Informe de la práctica
+├── requirements.txt             # Dependencias del proyecto
+├── .gitignore                   # Archivos ignorados por Git
+└── README.md                    # Este archivo
 ```
 
 ## 6. Información adicional
